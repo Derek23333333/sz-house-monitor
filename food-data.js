@@ -1,5 +1,5 @@
 var foodData = {
-  "generated_at": "2026-12-20 18:13:34",
+  "generated_at": "2026-12-21 22:02:05",
   "city": "深圳",
   "total": 708,
   "stats": {
